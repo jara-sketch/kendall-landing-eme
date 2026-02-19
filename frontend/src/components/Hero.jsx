@@ -31,10 +31,20 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2, ease: 'easeOut' }}
-          className="font-questrial text-xl sm:text-2xl md:text-3xl text-gray-400 mb-12 tracking-wide"
+          className="font-questrial text-xl sm:text-2xl md:text-3xl text-gray-400 mb-4 tracking-wide"
           data-testid="hero-subtitle"
         >
           Arte Disruptivo & Atmosférico
+        </motion.p>
+        
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.8, delay: 0.3, ease: 'easeOut' }}
+          className="font-questrial text-base sm:text-lg text-blood mb-12 tracking-widest uppercase"
+          data-testid="hero-tagline"
+        >
+          18 años materializando la oscuridad
         </motion.p>
         
         <motion.a
