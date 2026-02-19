@@ -25,10 +25,25 @@ const esculturas = [
   },
 ];
 
-const oleoPlaceholders = [
-  { id: 1, title: 'Óleo I', technique: 'Óleo sobre lienzo' },
-  { id: 2, title: 'Óleo II', technique: 'Óleo sobre lienzo' },
-  { id: 3, title: 'Óleo III', technique: 'Óleo sobre lienzo' },
+const oleos = [
+  { 
+    id: 1, 
+    title: 'Memento Mori Escarlata', 
+    technique: 'Óleo sobre lienzo circular, 40 cm, 2026',
+    image: 'https://customer-assets.emergentagent.com/job_task-executor-25/artifacts/wggw0ry9_Memento%20Mori%20Escarlata.%2040%20cm.%202026.jpeg'
+  },
+  { 
+    id: 2, 
+    title: 'Mujer con Conejo', 
+    technique: 'Óleo sobre lienzo, 50 x 70 cm, 2025',
+    image: 'https://customer-assets.emergentagent.com/job_task-executor-25/artifacts/blm3c7n5_Mujer%20con%20Conejo.%20%2050%20x%2070%20cm.%202025.jpeg'
+  },
+  { 
+    id: 3, 
+    title: 'Mujer con Flores', 
+    technique: 'Óleo sobre lienzo, 50 x 60 cm, 2025',
+    image: 'https://customer-assets.emergentagent.com/job_task-executor-25/artifacts/hwgbfumb_Mujer%20con%20Flores.%2050%20x%2060%20cm.%202025.jpeg'
+  },
 ];
 
 const skullsCollection = [
