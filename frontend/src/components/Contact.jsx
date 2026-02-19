@@ -1,6 +1,33 @@
 import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
-import { Instagram, Mail, MapPin } from 'lucide-react';
+import { Instagram, Mail, MapPin, Phone, Facebook } from 'lucide-react';
+
+const contactLinks = [
+  {
+    name: 'Instagram',
+    href: 'https://www.instagram.com/redzombie_inkart?igsh=MWtzbHh2emlnbWI0eA==',
+    icon: Instagram,
+    label: '@redzombie_inkart',
+  },
+  {
+    name: 'WhatsApp',
+    href: 'https://wa.me/524422634254',
+    icon: Phone,
+    label: '+52 442 263 4254',
+  },
+  {
+    name: 'Facebook',
+    href: 'https://www.facebook.com/share/17s8it6Ux6/',
+    icon: Facebook,
+    label: 'Facebook',
+  },
+  {
+    name: 'Email',
+    href: 'mailto:kennyredzombie@gmail.com',
+    icon: Mail,
+    label: 'kennyredzombie@gmail.com',
+  },
+];
 
 export default function Contact() {
   const ref = useRef(null);
@@ -36,31 +63,25 @@ export default function Contact() {
           initial={{ opacity: 0, y: 20 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 0.4 }}
-          className="flex justify-center gap-8 mb-12"
+          className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-12"
         >
-          <a
-            href="https://instagram.com"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex flex-col items-center gap-3 text-gray-400 hover:text-blood transition-colors duration-300 group"
-            data-testid="contact-instagram"
-          >
-            <div className="w-16 h-16 border border-smoke rounded-full flex items-center justify-center group-hover:border-blood transition-colors duration-300">
-              <Instagram size={24} />
-            </div>
-            <span className="font-questrial text-sm uppercase tracking-wider">Instagram</span>
-          </a>
-
-          <a
-            href="mailto:contact@kendallrosas.com"
-            className="flex flex-col items-center gap-3 text-gray-400 hover:text-blood transition-colors duration-300 group"
-            data-testid="contact-email"
-          >
-            <div className="w-16 h-16 border border-smoke rounded-full flex items-center justify-center group-hover:border-blood transition-colors duration-300">
-              <Mail size={24} />
-            </div>
-            <span className="font-questrial text-sm uppercase tracking-wider">Email</span>
-          </a>
+          {contactLinks.map((link, index) => (
+            <a
+              key={link.name}
+              href={link.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex flex-col items-center gap-3 text-gray-400 hover:text-blood transition-colors duration-300 group"
+              data-testid={`contact-${link.name.toLowerCase()}`}
+            >
+              <div className="w-14 h-14 md:w-16 md:h-16 border border-smoke rounded-full flex items-center justify-center group-hover:border-blood group-hover:bg-blood/10 transition-all duration-300">
+                <link.icon size={22} />
+              </div>
+              <span className="font-questrial text-xs md:text-sm uppercase tracking-wider">
+                {link.name}
+              </span>
+            </a>
+          ))}
         </motion.div>
 
         <motion.div
