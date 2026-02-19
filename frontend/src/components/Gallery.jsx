@@ -94,6 +94,7 @@ const divinoEternoCollection = [
 const categories = [
   { id: 'escultura', name: 'Escultura' },
   { id: 'oleo', name: 'Óleo' },
+  { id: 'acuarela', name: 'Acuarelas' },
   { id: 'digital', name: 'Arte Digital' },
 ];
 
