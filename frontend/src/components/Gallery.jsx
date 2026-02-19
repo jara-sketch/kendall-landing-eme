@@ -46,6 +46,27 @@ const oleos = [
   },
 ];
 
+const acuarelas = [
+  { 
+    id: 1, 
+    title: 'Amapolas', 
+    technique: 'Acuarela, 21 x 28 cm, 2025 (Vendida)',
+    image: 'https://customer-assets.emergentagent.com/job_task-executor-25/artifacts/6hibcoky_Amapolas.%2021%20x%2028%20cm.%202025%20%28Vendida%29.jpeg'
+  },
+  { 
+    id: 2, 
+    title: 'Medusa Neón', 
+    technique: 'Acuarela, tinta china, lápiz de cera, 35 x 50 cm, 2024',
+    image: 'https://customer-assets.emergentagent.com/job_task-executor-25/artifacts/18mexjsn_Medusa%20Ne%C3%B3n.%20Acuarela%2C%20tinta%20china%2C%20l%C3%A1piz%20de%20cera.%2035%20x%2050%20cm.%202024.jpeg'
+  },
+  { 
+    id: 3, 
+    title: 'Sueño Lovecraftiano', 
+    technique: 'Acuarela, 48 x 34.5 cm, 2012',
+    image: 'https://customer-assets.emergentagent.com/job_task-executor-25/artifacts/50yiaivi_Sue%C3%B1o%20Lovecraftiano.%2048%20x%2034.5%20cm.%202012.jpeg'
+  },
+];
+
 const skullsCollection = [
   { id: 1, title: 'Feto', image: 'https://customer-assets.emergentagent.com/job_task-executor-25/artifacts/pwwpi56q_feto%20%2820240328093550%29.png' },
   { id: 2, title: 'Gestación', image: 'https://customer-assets.emergentagent.com/job_task-executor-25/artifacts/32cgj9ox_Gestaci%C3%B3n%20%2820240328084339%29.png' },
