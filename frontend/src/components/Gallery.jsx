@@ -344,6 +344,19 @@ export default function Gallery() {
               />
             ))}
 
+          {activeCategory === 'acuarela' &&
+            acuarelas.map((obra, index) => (
+              <ImageCard
+                key={obra.id}
+                image={obra.image}
+                title={obra.title}
+                technique={obra.technique}
+                onClick={() => openLightbox(obra.image, obra.title)}
+                index={index}
+                isInView={isInView}
+              />
+            ))}
+
           {activeCategory === 'digital' &&
             activeCollection === 'skulls' &&
             skullsCollection.map((obra, index) => (
