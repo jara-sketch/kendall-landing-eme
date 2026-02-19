@@ -310,11 +310,13 @@ export default function Gallery() {
             ))}
 
           {activeCategory === 'oleo' &&
-            oleoPlaceholders.map((obra, index) => (
-              <PlaceholderCard
+            oleos.map((obra, index) => (
+              <ImageCard
                 key={obra.id}
+                image={obra.image}
                 title={obra.title}
                 technique={obra.technique}
+                onClick={() => openLightbox(obra.image, obra.title)}
                 index={index}
                 isInView={isInView}
               />
